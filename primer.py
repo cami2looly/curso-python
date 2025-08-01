@@ -23,3 +23,4 @@ while True:
         print("¡Hasta luego!")
         break
     print(verificar_paridad(entrada))
+    print("nueva linea")
